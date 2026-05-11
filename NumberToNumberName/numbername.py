@@ -2,6 +2,9 @@
 # Eg:
 # 61893: Sixty One Thousand Eight Hundred Ninety Three
 
+from statistics import linear_regression
+
+
 __import__('os').system('cls')
 
 
@@ -139,3 +142,8 @@ else:
                 print(f"\n{placeholder} in words is: {Y}{name}{W}")
         else:
                 print(f"\n{placeholder} in words is: {Y}Minus {name}{W}")
+
+
+
+                #lets add new linear_regression
+
